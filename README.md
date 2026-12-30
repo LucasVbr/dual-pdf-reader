@@ -18,7 +18,7 @@ The interface is in French.
 
 ## Getting started
 
-Requires Java 11 or later. The PDF library, [Apache PDFBox](https://pdfbox.apache.org), is included in `lib`.
+Requires Java 14 or later. The PDF library, [Apache PDFBox](https://pdfbox.apache.org), is included in `lib`.
 
 ```sh
 git clone https://github.com/LucasVbr/dual-pdf-reader.git
