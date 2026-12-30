@@ -8,3 +8,6 @@ out/*
 
 # Dossier pour l'executable
 META-INF/
+
+# Raccourcis enregistrés par l'application
+raccourcis.save
